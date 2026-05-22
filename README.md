@@ -1,6 +1,6 @@
 # Meu Projeto
 
-Este é meu primero projeto no GitHub!
+Este é meu primeiro projeto no GitHub!
 
 ## O que é isso?
 
@@ -14,4 +14,4 @@ Um repositório de exemplo para aprender a usar Git e GitHub.
 
 ## Contribuindo
 
-Fique a vontade para abrir issues e pull requests.
+Fique à vontade para abrir issues e pull requests.
